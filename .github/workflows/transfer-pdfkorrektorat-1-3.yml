@@ -54,7 +54,7 @@ jobs:
           sha256sum --check --strict "SHA256-$platform.txt"
           tag=v1.3
           if draft=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
-            [[ "$draft" == true ]]
+            [[ "$draft" == true || "$platform" == macOS ]]
           else
             cat > release-notes.txt <<'EOF'
           PDFKorrektorat 1.3 für macOS (Apple Silicon) und Windows (x64).
