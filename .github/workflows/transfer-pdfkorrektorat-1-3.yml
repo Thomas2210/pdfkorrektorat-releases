@@ -63,6 +63,9 @@ jobs:
           - Markierungen und ihre Randnotizen erhalten dieselbe kleine hochgestellte Nummer pro Seite.
           - Mit „Freier Rahmen“ kannst du auch auf PDFs mit Textebene einen Rahmen selbst ziehen. Die Wortmarkierung bleibt als separates Werkzeug verfügbar.
 
+          - Beim Tippen in Korrekturen, freien Kommentaren und Feedback setzt die App deutsche Anführungszeichen („…“).
+          - Mit „Freier Kommentar“ kannst du direkt auf die PDF-Seite oder in den Korrekturrand klicken.
+
           PDFKorrektorat arbeitet lokal. Die Installationsdateien und die Windows-HEIC-Quellcodes findest du unter Assets. Die [Quellcodes zu den weiteren mitgelieferten Open-Source-Bibliotheken](https://github.com/Thomas2210/pdfkorrektorat-releases/releases/tag/v1.0) sind weiterhin separat erhältlich.
           EOF
             gh release create "$tag" --draft --target ef981aa38884b74c6d87cf7be4748a3583b52cf6 \
